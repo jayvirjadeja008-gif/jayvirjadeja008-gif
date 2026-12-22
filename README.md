@@ -1,85 +1,33 @@
-<div align="center">
-
-<!-- 1. CYBERPUNK HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05060a,50:ff003c,100:00f0ff&height=180&section=header&text=JAYVIR%20JADEJA&fontSize=44&fontColor=fcee09&fontAlignY=36&desc=AI%20%26%20ML%20NETRUNNER%20%7C%20FRONTEND%20ARCHITECT%20%C2%B7%20INDIA&descAlignY=58&descSize=15&stroke=05060a&strokeWidth=2" width="100%" alt="Jayvir Jadeja Cyberpunk Header" />
-
-<!-- 2. ANIMATED NETRUNNER TERMINAL TYPING -->
-<a href="https://github.com/jayvirjadeja008-gif">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=FCEE09&center=true&vCenter=true&width=850&height=50&lines=%3E+NETWATCH_OS+v20.77+%2F%2F+1st+Year+CSE+(AI%26ML);%3E+CRAFT%3A+Frontend+%2B+AI+Pipelines+%2B+Cloud+Systems;%3E+STATUS%3A+Shipping+in+Night+City+%2F%2F+India" alt="Netrunner Typing" />
-</a>
-
-</div>
-
-<br />
-
-<!-- 3. CYBERWARE LOADOUT (CLEAN ALIGNED TABLE) -->
-<h3 align="center">🦾 CYBERWARE LOADOUT // TECH STACK</h3>
-
-<div align="center">
-
-| Cyberware Slot | Domain | Loadout |
-| :--- | :--- | :--- |
-| **🟡 KIROSHI OPTICS** | Frontend &amp; Design | ![TypeScript](https://img.shields.io/badge/TypeScript-00f0ff?style=for-the-badge&logo=typescript&logoColor=ffffff&labelColor=0b0e17) ![JavaScript](https://img.shields.io/badge/JavaScript-fcee09?style=for-the-badge&logo=javascript&logoColor=ffffff&labelColor=0b0e17) ![HTML5](https://img.shields.io/badge/HTML5-ff003c?style=for-the-badge&logo=html5&logoColor=ffffff&labelColor=0b0e17) ![Figma](https://img.shields.io/badge/Figma-00f0ff?style=for-the-badge&logo=figma&logoColor=ffffff&labelColor=0b0e17) ![Illustrator](https://img.shields.io/badge/Illustrator-fcee09?style=for-the-badge&logo=adobeillustrator&logoColor=ffffff&labelColor=0b0e17) |
-| **🔴 NEURAL CORE** | AI&amp;ML &amp; Systems | ![Python](https://img.shields.io/badge/Python-fcee09?style=for-the-badge&logo=python&logoColor=ffffff&labelColor=0b0e17) ![C](https://img.shields.io/badge/C-00f0ff?style=for-the-badge&logo=c&logoColor=ffffff&labelColor=0b0e17) ![Go](https://img.shields.io/badge/Go-ff003c?style=for-the-badge&logo=go&logoColor=ffffff&labelColor=0b0e17) |
-| **🔵 NETWATCH DECK** | Cloud &amp; DevOps | ![Docker](https://img.shields.io/badge/Docker-00f0ff?style=for-the-badge&logo=docker&logoColor=ffffff&labelColor=0b0e17) ![AWS](https://img.shields.io/badge/AWS-fcee09?style=for-the-badge&logo=amazonaws&logoColor=ffffff&labelColor=0b0e17) ![GCP](https://img.shields.io/badge/GCP-ff003c?style=for-the-badge&logo=googlecloud&logoColor=ffffff&labelColor=0b0e17) |
-
-</div>
-
-<br />
-
-<!-- 4. ACTIVE GIGS (LIVE PINNED REPO CARDS) -->
-<h3 align="center">🎯 ACTIVE GIGS // FEATURED REPOS</h3>
+<img src="./hero.svg" width="100%" alt="Jayvir Jadeja">
 
 <p align="center">
-  <a href="https://github.com/jayvirjadeja008-gif/campuskart">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jayvirjadeja008-gif&repo=campuskart&bg_color=05060a&title_color=fcee09&icon_color=00f0ff&text_color=e2e8f0&border_color=ff003c" alt="campuskart" />
-  </a>
-  <a href="https://github.com/jayvirjadeja008-gif/llm-pipeline-explorer">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jayvirjadeja008-gif&repo=llm-pipeline-explorer&bg_color=05060a&title_color=00f0ff&icon_color=fcee09&text_color=e2e8f0&border_color=00f0ff" alt="llm-pipeline-explorer" />
-  </a>
-  <br />
-  <a href="https://github.com/jayvirjadeja008-gif/digital-detective-8547">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jayvirjadeja008-gif&repo=digital-detective-8547&bg_color=05060a&title_color=ff003c&icon_color=fcee09&text_color=e2e8f0&border_color=fcee09" alt="digital-detective-8547" />
-  </a>
-  <a href="https://github.com/jayvirjadeja008-gif/saathcare">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=jayvirjadeja008-gif&repo=saathcare&bg_color=05060a&title_color=4ade80&icon_color=00f0ff&text_color=e2e8f0&border_color=00f0ff" alt="saathcare" />
-  </a>
+<a href="https://github.com/jayvirjadeja008-gif/Dataforge-SYNCRON"><img src="./Dataforge-SYNCRON.svg" width="49%" alt="Dataforge-SYNCRON"></a>
+<a href="https://github.com/jayvirjadeja008-gif/Voice-Khata-"><img src="./Voice-Khata-.svg" width="49%" alt="Voice-Khata-"></a>
+<a href="https://github.com/jayvirjadeja008-gif/evalipie"><img src="./evalipie.svg" width="49%" alt="evalipie"></a>
+<a href="https://github.com/jayvirjadeja008-gif/llm-pipeline-explorer"><img src="./llm-pipeline-explorer.svg" width="49%" alt="llm-pipeline-explorer"></a>
+<a href="https://github.com/jayvirjadeja008-gif/anaconda-titan-coil"><img src="./anaconda-titan-coil.svg" width="49%" alt="anaconda-titan-coil"></a>
+<a href="https://github.com/jayvirjadeja008-gif/SYNCRON"><img src="./SYNCRON.svg" width="49%" alt="SYNCRON"></a>
+<a href="https://github.com/jayvirjadeja008-gif/saathcare"><img src="./saathcare.svg" width="49%" alt="saathcare"></a>
+<a href="https://github.com/jayvirjadeja008-gif/digital-detective-8547"><img src="./digital-detective-8547.svg" width="49%" alt="digital-detective-8547"></a>
+<a href="https://github.com/jayvirjadeja008-gif/portfolio-8547-snai"><img src="./portfolio-8547-snai.svg" width="49%" alt="portfolio-8547-snai"></a>
+<a href="https://github.com/jayvirjadeja008-gif/pandas"><img src="./pandas.svg" width="49%" alt="pandas"></a>
+<a href="https://github.com/jayvirjadeja008-gif/open-source-lab"><img src="./open-source-lab.svg" width="49%" alt="open-source-lab"></a>
+<a href="https://github.com/jayvirjadeja008-gif/mdn-css-examples"><img src="./mdn-css-examples.svg" width="49%" alt="mdn-css-examples"></a>
+<a href="https://github.com/jayvirjadeja008-gif/ishan-one8"><img src="./ishan-one8.svg" width="49%" alt="ishan-one8"></a>
+<a href="https://github.com/jayvirjadeja008-gif/superplane"><img src="./superplane.svg" width="49%" alt="superplane"></a>
+<a href="https://github.com/jayvirjadeja008-gif/campuskart"><img src="./campuskart.svg" width="49%" alt="campuskart"></a>
+<a href="https://github.com/jayvirjadeja008-gif/rea"><img src="./rea.svg" width="49%" alt="rea"></a>
+<a href="https://github.com/jayvirjadeja008-gif/type-your-name-for-attendance-"><img src="./type-your-name-for-attendance-.svg" width="49%" alt="type-your-name-for-attendance-"></a>
+<a href="https://github.com/jayvirjadeja008-gif/qr-pillow-combiner"><img src="./qr-pillow-combiner.svg" width="49%" alt="qr-pillow-combiner"></a>
+<a href="https://github.com/jayvirjadeja008-gif/The_Digital_Detective"><img src="./The_Digital_Detective.svg" width="49%" alt="The_Digital_Detective"></a>
+<a href="https://github.com/jayvirjadeja008-gif/jayvirjadeja008-gif"><img src="./jayvirjadeja008-gif.svg" width="49%" alt="jayvirjadeja008-gif"></a>
+<a href="https://github.com/jayvirjadeja008-gif/blahblah"><img src="./blahblah.svg" width="49%" alt="blahblah"></a>
+<a href="https://github.com/jayvirjadeja008-gif/hello"><img src="./hello.svg" width="49%" alt="hello"></a>
+<a href="https://github.com/jayvirjadeja008-gif/portfolio"><img src="./portfolio.svg" width="49%" alt="portfolio"></a>
+<a href="https://github.com/jayvirjadeja008-gif/worksheet13a"><img src="./worksheet13a.svg" width="49%" alt="worksheet13a"></a>
+<a href="https://github.com/jayvirjadeja008-gif/worksheet12a"><img src="./worksheet12a.svg" width="49%" alt="worksheet12a"></a>
+<a href="https://github.com/jayvirjadeja008-gif/Local-Repo"><img src="./Local-Repo.svg" width="49%" alt="Local-Repo"></a>
+<a href="https://github.com/jayvirjadeja008-gif/Jayvir-Jadeja"><img src="./Jayvir-Jadeja.svg" width="49%" alt="Jayvir-Jadeja"></a>
 </p>
 
-<br />
-
-<!-- 5. NIGHT CITY TELEMETRY (GITHUB STATS) -->
-<h3 align="center">⚡ SYSTEM TELEMETRY // STATS</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jayvirjadeja008-gif&show_icons=true&bg_color=05060a&title_color=fcee09&icon_color=00f0ff&text_color=e2e8f0&border_color=ff003c" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayvirjadeja008-gif&layout=compact&bg_color=05060a&title_color=fcee09&text_color=e2e8f0&border_color=00f0ff" height="175" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jayvirjadeja008-gif&background=05060a&border=fcee09&stroke=ff003c&ring=00f0ff&fire=fcee09&currStreakNum=fcee09&sideNums=00f0ff&currStreakLabel=00f0ff&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
-</p>
-
-<br />
-
-<!-- 6. LIVE CYBERDECK ACTIVITY GRAPH -->
-<h3 align="center">🏙️ NIGHT CITY TELEMETRY // CONTRIBUTION PULSE</h3>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jayvirjadeja008-gif&bg_color=05060a&color=00f0ff&line=ff003c&point=fcee09&area=true&area_color=00f0ff&hide_border=false&border_color=fcee09" width="100%" alt="Night City Contribution Graph" />
-</div>
-
-<br />
-
-<!-- 7. ENCRYPTED COMMS -->
-<h3 align="center">📡 ENCRYPTED COMMS</h3>
-
-<p align="center">
-  <a href="mailto:jayvirjadeja008@gmail.com"><img src="https://img.shields.io/badge/EMAIL-jayvirjadeja008%40gmail.com-00f0ff?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=05060a" alt="Email" /></a>
-  <a href="https://linkedin.com/in/jayvir-jadeja-66643743a/"><img src="https://img.shields.io/badge/LINKEDIN-Jayvir_Jadeja-fcee09?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=05060a" alt="LinkedIn" /></a>
-  <a href="https://instagram.com/totallynot.jayvir"><img src="https://img.shields.io/badge/INSTAGRAM-%40totallynot.jayvir-ff003c?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=05060a" alt="Instagram" /></a>
-</p>
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:ff003c,100:05060a&height=90&section=footer" width="100%" alt="Cyberpunk Footer" />
+[Dataforge-SYNCRON live](https://psyncron.vercel.app) · [Voice-Khata- live](https://frontend-psyncron.vercel.app) · [llm-pipeline-explorer live](https://llm-pipeline-explorer-livid.vercel.app/) · [anaconda-titan-coil live](https://jayvirjadeja008-gif.github.io/anaconda-titan-coil/) · [portfolio-8547-snai live](https://portfolio-8547-snai.vercel.app) · [campuskart live](https://campuskart-kappa.vercel.app)
