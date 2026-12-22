@@ -1,49 +1,29 @@
 <div align="center">
 
-<!-- 1. CYBERPUNK ANIMATED HEADER BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff003c,50:fcee09,100:00f0ff&height=180&section=header&text=JAYVIR%20%22V-08%22%20JADEJA&fontSize=42&fontColor=05060a&fontAlignY=38&desc=AI%26ML%20NETRUNNER%20%2F%2F%20FRONTEND%20ARCHITECT%20%C2%B7%20INDIA&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Jayvir V-08 Jadeja Header" />
+<!-- 1. CYBERPUNK HEADER BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05060a,50:ff003c,100:00f0ff&height=180&section=header&text=JAYVIR%20JADEJA&fontSize=44&fontColor=fcee09&fontAlignY=36&desc=AI%20%26%20ML%20NETRUNNER%20%7C%20FRONTEND%20ARCHITECT%20%C2%B7%20INDIA&descAlignY=58&descSize=15&stroke=05060a&strokeWidth=2" width="100%" alt="Jayvir Jadeja Cyberpunk Header" />
 
 <!-- 2. ANIMATED NETRUNNER TERMINAL TYPING -->
 <a href="https://github.com/jayvirjadeja008-gif">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2800&pause=900&color=FCEE09&center=true&vCenter=true&multiline=true&repeat=true&width=720&height=75&lines=%3E+NETWATCH_OS+v20.77+%2F%2F+1st+Year+CSE+(AI%26ML)+Student;%3E+BUILDING+UI%2FUX+%2B+AI+PIPELINES+%2B+CLOUD+SYSTEMS" alt="Netrunner Typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2600&pause=900&color=FCEE09&center=true&vCenter=true&width=850&height=50&lines=%3E+NETWATCH_OS+v20.77+%2F%2F+1st+Year+CSE+(AI%26ML);%3E+CRAFT%3A+Frontend+%2B+AI+Pipelines+%2B+Cloud+Systems;%3E+STATUS%3A+Shipping+in+Night+City+%2F%2F+India" alt="Netrunner Typing" />
 </a>
-
-<!-- Optional: To add your 3D Cyberpunk F1 Car here, drag & drop cyber-f1-ride.jpg directly into the GitHub README editor! -->
 
 </div>
 
 <br />
 
-<!-- 3. CYBERWARE LOADOUT (TECH STACK) -->
+<!-- 3. CYBERWARE LOADOUT (CLEAN ALIGNED TABLE) -->
 <h3 align="center">🦾 CYBERWARE LOADOUT // TECH STACK</h3>
 
-<table align="center">
-  <tr>
-    <td align="center" width="33%">
-      <strong>🟡 KIROSHI OPTICS</strong><br />
-      <sub>Frontend &amp; Design</sub><br /><br />
-      <img src="https://img.shields.io/badge/TypeScript-00f0ff?style=for-the-badge&logo=typescript&logoColor=05060a&labelColor=0b0e17" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/JavaScript-fcee09?style=for-the-badge&logo=javascript&logoColor=05060a&labelColor=0b0e17" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/HTML5-ff003c?style=for-the-badge&logo=html5&logoColor=ffffff&labelColor=0b0e17" alt="HTML5" />
-      <img src="https://img.shields.io/badge/Figma-00f0ff?style=for-the-badge&logo=figma&logoColor=05060a&labelColor=0b0e17" alt="Figma" />
-      <img src="https://img.shields.io/badge/Illustrator-fcee09?style=for-the-badge&logo=adobeillustrator&logoColor=05060a&labelColor=0b0e17" alt="Illustrator" />
-    </td>
-    <td align="center" width="33%">
-      <strong>🔴 NEURAL CORE</strong><br />
-      <sub>AI&amp;ML &amp; Systems</sub><br /><br />
-      <img src="https://img.shields.io/badge/Python-fcee09?style=for-the-badge&logo=python&logoColor=05060a&labelColor=0b0e17" alt="Python" />
-      <img src="https://img.shields.io/badge/C-00f0ff?style=for-the-badge&logo=c&logoColor=05060a&labelColor=0b0e17" alt="C" />
-      <img src="https://img.shields.io/badge/Go-ff003c?style=for-the-badge&logo=go&logoColor=ffffff&labelColor=0b0e17" alt="Go" />
-    </td>
-    <td align="center" width="33%">
-      <strong>🔵 NETWATCH DECK</strong><br />
-      <sub>Cloud &amp; DevOps</sub><br /><br />
-      <img src="https://img.shields.io/badge/Docker-00f0ff?style=for-the-badge&logo=docker&logoColor=05060a&labelColor=0b0e17" alt="Docker" />
-      <img src="https://img.shields.io/badge/AWS-fcee09?style=for-the-badge&logo=amazonaws&logoColor=05060a&labelColor=0b0e17" alt="AWS" />
-      <img src="https://img.shields.io/badge/GCP-ff003c?style=for-the-badge&logo=googlecloud&logoColor=ffffff&labelColor=0b0e17" alt="GCP" />
-    </td>
-  </tr>
-</table>
+<div align="center">
+
+| Cyberware Slot | Domain | Loadout |
+| :--- | :--- | :--- |
+| **🟡 KIROSHI OPTICS** | Frontend &amp; Design | ![TypeScript](https://img.shields.io/badge/TypeScript-00f0ff?style=for-the-badge&logo=typescript&logoColor=ffffff&labelColor=0b0e17) ![JavaScript](https://img.shields.io/badge/JavaScript-fcee09?style=for-the-badge&logo=javascript&logoColor=ffffff&labelColor=0b0e17) ![HTML5](https://img.shields.io/badge/HTML5-ff003c?style=for-the-badge&logo=html5&logoColor=ffffff&labelColor=0b0e17) ![Figma](https://img.shields.io/badge/Figma-00f0ff?style=for-the-badge&logo=figma&logoColor=ffffff&labelColor=0b0e17) ![Illustrator](https://img.shields.io/badge/Illustrator-fcee09?style=for-the-badge&logo=adobeillustrator&logoColor=ffffff&labelColor=0b0e17) |
+| **🔴 NEURAL CORE** | AI&amp;ML &amp; Systems | ![Python](https://img.shields.io/badge/Python-fcee09?style=for-the-badge&logo=python&logoColor=ffffff&labelColor=0b0e17) ![C](https://img.shields.io/badge/C-00f0ff?style=for-the-badge&logo=c&logoColor=ffffff&labelColor=0b0e17) ![Go](https://img.shields.io/badge/Go-ff003c?style=for-the-badge&logo=go&logoColor=ffffff&labelColor=0b0e17) |
+| **🔵 NETWATCH DECK** | Cloud &amp; DevOps | ![Docker](https://img.shields.io/badge/Docker-00f0ff?style=for-the-badge&logo=docker&logoColor=ffffff&labelColor=0b0e17) ![AWS](https://img.shields.io/badge/AWS-fcee09?style=for-the-badge&logo=amazonaws&logoColor=ffffff&labelColor=0b0e17) ![GCP](https://img.shields.io/badge/GCP-ff003c?style=for-the-badge&logo=googlecloud&logoColor=ffffff&labelColor=0b0e17) |
+
+</div>
 
 <br />
 
@@ -96,10 +76,10 @@
 
 <p align="center">
   <a href="mailto:jayvirjadeja008@gmail.com"><img src="https://img.shields.io/badge/EMAIL-jayvirjadeja008%40gmail.com-00f0ff?style=for-the-badge&logo=gmail&logoColor=ffffff&labelColor=05060a" alt="Email" /></a>
-  <a href="https://linkedin.com/in/jayvir-jadeja-66643743a/"><img src="https://img.shields.io/badge/LINKEDIN-Jayvir_Jadeja-fcee09?style=for-the-badge&logo=linkedin&logoColor=05060a&labelColor=05060a" alt="LinkedIn" /></a>
+  <a href="https://linkedin.com/in/jayvir-jadeja-66643743a/"><img src="https://img.shields.io/badge/LINKEDIN-Jayvir_Jadeja-fcee09?style=for-the-badge&logo=linkedin&logoColor=ffffff&labelColor=05060a" alt="LinkedIn" /></a>
   <a href="https://instagram.com/totallynot.jayvir"><img src="https://img.shields.io/badge/INSTAGRAM-%40totallynot.jayvir-ff003c?style=for-the-badge&logo=instagram&logoColor=ffffff&labelColor=05060a" alt="Instagram" /></a>
 </p>
 
 <br />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:fcee09,100:ff003c&height=90&section=footer" width="100%" alt="Cyberpunk Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00f0ff,50:ff003c,100:05060a&height=90&section=footer" width="100%" alt="Cyberpunk Footer" />
