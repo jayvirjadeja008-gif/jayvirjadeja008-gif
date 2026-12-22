@@ -1,5 +1,5 @@
 <img src="./hero.svg" width="100%" alt="Jayvir Jadeja">
-
+<img src="./stats.svg" width="100%" alt="Pull request counts, languages and tools">
 <p align="center">
 <a href="https://github.com/jayvirjadeja008-gif/Dataforge-SYNCRON"><img src="./Dataforge-SYNCRON.svg" width="49%" alt="Dataforge-SYNCRON"></a>
 <a href="https://github.com/jayvirjadeja008-gif/Voice-Khata-"><img src="./Voice-Khata-.svg" width="49%" alt="Voice-Khata-"></a>
@@ -29,5 +29,3 @@
 <a href="https://github.com/jayvirjadeja008-gif/Local-Repo"><img src="./Local-Repo.svg" width="49%" alt="Local-Repo"></a>
 <a href="https://github.com/jayvirjadeja008-gif/Jayvir-Jadeja"><img src="./Jayvir-Jadeja.svg" width="49%" alt="Jayvir-Jadeja"></a>
 </p>
-
-[Dataforge-SYNCRON live](https://psyncron.vercel.app) · [Voice-Khata- live](https://frontend-psyncron.vercel.app) · [llm-pipeline-explorer live](https://llm-pipeline-explorer-livid.vercel.app/) · [anaconda-titan-coil live](https://jayvirjadeja008-gif.github.io/anaconda-titan-coil/) · [portfolio-8547-snai live](https://portfolio-8547-snai.vercel.app) · [campuskart live](https://campuskart-kappa.vercel.app)
