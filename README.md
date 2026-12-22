@@ -1,5 +1,25 @@
 <img src="./hero.svg" width="100%" alt="Jayvir Jadeja">
 <img src="./stats.svg" width="100%" alt="Pull request counts, languages and tools">
+## About me
+
+I'm Jayvir, a first-year CSE (AI & ML) student in India. I work on frontend, AI pipelines and cloud systems.
+
+<!-- Fill in and remove these arrows to show it:
+**Currently working on:** your project here
+-->
+
+## Featured projects
+
+- **[ANACONDA: TITAN COIL](https://github.com/jayvirjadeja008-gif/anaconda-titan-coil)**: a 3D giant-snake city destruction game in WebGL. [Play it](https://jayvirjadeja008-gif.github.io/anaconda-titan-coil/)
+- **[LLM Pipeline Explorer](https://github.com/jayvirjadeja008-gif/llm-pipeline-explorer)**: interactive tokenization and 3D vector embeddings in vanilla JS. [Try it](https://llm-pipeline-explorer-livid.vercel.app/)
+- **[EvaliPie](https://github.com/jayvirjadeja008-gif/evalipie)**: a real-time retail engine using PostgreSQL, Kafka, OpenSearch and React.
+
+## Open source highlights
+
+- Added the Next.js frontend and API routes to SaathCare ([merged pull request](https://github.com/SuspiciousChip/saathcare/pull/1))
+
+## All repositories
+
 <p align="center">
 <a href="https://github.com/jayvirjadeja008-gif/Dataforge-SYNCRON"><img src="./Dataforge-SYNCRON.svg" width="49%" alt="Dataforge-SYNCRON"></a>
 <a href="https://github.com/jayvirjadeja008-gif/Voice-Khata-"><img src="./Voice-Khata-.svg" width="49%" alt="Voice-Khata-"></a>
@@ -29,3 +49,11 @@
 <a href="https://github.com/jayvirjadeja008-gif/Local-Repo"><img src="./Local-Repo.svg" width="49%" alt="Local-Repo"></a>
 <a href="https://github.com/jayvirjadeja008-gif/Jayvir-Jadeja"><img src="./Jayvir-Jadeja.svg" width="49%" alt="Jayvir-Jadeja"></a>
 </p>
+
+## Contribution snake
+
+<img src="https://raw.githubusercontent.com/jayvirjadeja008-gif/jayvirjadeja008-gif/output/snake.svg" width="100%" alt="Snake eating my contribution graph">
+
+## Contact
+
+[Email](mailto:jayvirjadeja008@gmail.com) · [Portfolio](https://portfolio-8547-snai.vercel.app)
