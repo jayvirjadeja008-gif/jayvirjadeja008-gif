@@ -74,4 +74,4 @@ I'm Jayvir, a first-year CSE (AI & ML) student in India. I work on frontend, AI 
 
 ## Contact
 
-[Email](mailto:jayvirjadeja008@gmail.com) · [Portfolio](https://portfolio-8547-snai.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/jayvir-jadeja-66643743a/) · [Email](mailto:jayvirjadeja008@gmail.com) · [Portfolio](https://portfolio-8547-snai.vercel.app)
