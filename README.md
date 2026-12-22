@@ -19,6 +19,14 @@ I'm Jayvir, a first-year CSE (AI & ML) student in India. I work on frontend, AI 
 <img src="./focus.svg" width="100%" alt="AI and LLM pipelines, WebGL and 3D, full-stack apps, voice ledgers, release agents">
 
 
+## Tech stack
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=ts,js,py,c,go,html,css,react,postgres,kafka,docker,aws,gcp,git,github,figma&perline=8&theme=dark" alt="TypeScript, JavaScript, Python, C, Go, HTML, CSS, React, PostgreSQL, Kafka, Docker, AWS, GCP, Git, GitHub, Figma">
+</p>
+
+<img src="./focus.svg" width="100%" alt="AI pipelines and LLMs, voice AI, full-stack apps, WebGL and 3D, real-time systems, cloud">
+
 ## Featured projects
 
 - **[ANACONDA: TITAN COIL](https://github.com/jayvirjadeja008-gif/anaconda-titan-coil)**: a 3D giant-snake city destruction game in WebGL. [Play it](https://jayvirjadeja008-gif.github.io/anaconda-titan-coil/)
